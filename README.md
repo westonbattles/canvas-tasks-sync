@@ -1,3 +1,3 @@
-uses the canvas and google tasks apis to ge t a list of my school assignments and populate a google tasks list with the assignments, their due-dates, their competition status.
+a set of scripts that uses the canvas and google tasks apis together to repeatedly populate and update a google tasks list with all of my school assignments, their due-dates, and their completion status.
 
-uses gh actions and cron-job.org (goat) to query canvas every 12 hours
+it uses gh actions and cron-job.org (goat) to run a sync every 12 hours
